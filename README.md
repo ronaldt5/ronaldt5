@@ -18,13 +18,17 @@ custom joinery.
 
 ## Tech
 
-Plain **HTML + CSS + vanilla JavaScript** — no build step or dependencies.
-Fonts are loaded from Google Fonts; all imagery is CSS/SVG so the page works
-offline once fonts are cached.
+A single, self-contained **`index.html`** — the CSS and JavaScript are embedded
+right inside it, so there are no separate files to manage and nothing extra to
+load. Fonts come from Google Fonts; all imagery is CSS/SVG.
 
-## Run locally
+## Preview it
 
-Just open `index.html` in a browser, or serve the folder:
+**Just double-click `index.html`** — it opens in your web browser, fully styled.
+Because everything is in one file, it always looks right no matter where you
+open it from.
+
+(Optional) To serve the folder instead:
 
 ```bash
 python3 -m http.server 8000
@@ -33,9 +37,12 @@ python3 -m http.server 8000
 
 ## Customising
 
+Everything lives in `index.html`:
+
 - Update the brand name, phone (`+256 700 000 000`), WhatsApp number, email and
-  address in `index.html`.
+  address.
 - Replace the CSS-gradient product/gallery placeholders with real photos by
-  swapping the `.product__media--*` / `.gallery__item--*` backgrounds in
-  `styles.css` for `background-image: url(...)`.
-- Adjust the wood colour palette via the CSS variables at the top of `styles.css`.
+  swapping the `.product__media--*` / `.gallery__item--*` backgrounds for
+  `background-image: url(...)` in the `<style>` block.
+- Adjust the wood colour palette via the CSS variables at the top of the
+  `<style>` block.
